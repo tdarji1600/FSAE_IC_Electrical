@@ -1,0 +1,8051 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "a01edd1b-1d6b-4c4d-8d83-1474a631e652")
+	(paper "A1")
+	(lib_symbols
+		(symbol "Connector_Generic:Conn_01x02"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x02_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x03"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x03"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x03_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x04"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x04"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x04_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x05"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x05"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x05_1_1"
+				(rectangle
+					(start -1.27 6.35)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:D"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:Fuse"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Fuse"
+				(at -1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*Fuse*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Fuse_0_1"
+				(rectangle
+					(start -0.762 -2.54)
+					(end 0.762 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Fuse_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "FSAE Engine PCBs:PRY4-12V-900-1C-EF"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "K"
+				(at -7.62 8.382 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "PRY4-12V-900-1C-EF"
+				(at -7.62 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "PRY4-12V-900-1C-EF:RELAY_PRY4-12V-900-1C-EF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PRY4-12V-900-1C-EF_Same_Sky_-Formerly_CUI_Devices-.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Description" "General Purpose Relay SPDT (1 Form C) 12VDC Coil Through Hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PRY4-12V-900-1C-EF_Same_Sky_-Formerly_CUI_Devices-.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Same Sky (Formerly CUI Devices)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MAXIMUM_PACKAGE_HEIGHT" "19.8mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "PRY4-12V-900-1C-EF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "PARTREV" "1.0"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/PRY4-12V-900-1C-EF/Same+Sky/view-part/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "STANDARD" "Manufacturer Recommendations"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "PRY4-12V-900-1C-EF_0_0"
+				(polyline
+					(pts
+						(xy -7.62 5.08) (xy -2.54 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 -5.08) (xy -2.54 -5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -7.62 -7.62)
+					(end 7.62 7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 0.635) (xy -2.54 0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 -0.635) (xy -3.81 0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 5.08) (xy -2.54 0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0.635) (xy -1.27 0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -0.635) (xy -3.81 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -0.635) (xy -2.54 -5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0.635) (xy -1.27 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -0.635) (xy -2.54 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 -2.54) (xy 3.175 -2.54) (xy 2.54 -1.27) (xy 1.905 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 5.08) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 5.08) (xy 7.62 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -5.08) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.175 2.54) (xy 1.905 2.54) (xy 2.54 1.27) (xy 3.175 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 0) (xy 1.27 1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 0) (xy 3.81 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -5.08) (xy 2.54 -5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -12.7 5.08 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "C1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 -5.08 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "C2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 0 180)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "COM"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 5.08 180)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "NC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 -5.08 180)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "NO"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GNDPWR"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GNDPWR"
+				(at 0 -3.302 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GNDPWR_0_1"
+				(polyline
+					(pts
+						(xy -1.016 -1.27) (xy -1.27 -2.032) (xy -1.27 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -1.27) (xy -0.762 -2.032) (xy -0.762 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy -0.254 -2.032) (xy -0.254 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 -1.27) (xy 0.254 -2.032) (xy 0.254 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 -1.27) (xy -1.016 -1.27) (xy -1.016 -1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 -1.27) (xy 0.762 -2.032) (xy 0.762 -2.032) (xy 0.762 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GNDPWR_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 328.93 406.4)
+		(end 328.93 406.4)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "176bb093-bdfc-432e-bc84-7287d4720c86")
+	)
+	(rectangle
+		(start 19.05 339.09)
+		(end 121.92 419.1)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "7ca26230-8d72-4d0a-8801-7c57050d6584")
+	)
+	(rectangle
+		(start 137.16 294.64)
+		(end 255.27 339.09)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "979d2176-7be1-4d44-9c6c-2c1b01f515dd")
+	)
+	(rectangle
+		(start 19.05 294.64)
+		(end 137.16 339.09)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a99b93f1-1f0c-4053-b0fa-248a1b6f8a28")
+	)
+	(rectangle
+		(start 121.92 339.09)
+		(end 322.58 417.83)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d80f1fbb-6158-4f3d-ade7-7225589778a4")
+	)
+	(text "Sensors"
+		(exclude_from_sim no)
+		(at 239.014 299.72 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+			)
+		)
+		(uuid "907f67f0-d71d-4392-98da-5798eb9f9d4a")
+	)
+	(text "Engine Things"
+		(exclude_from_sim no)
+		(at 244.602 410.972 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+			)
+		)
+		(uuid "9648ea0a-c84c-4218-ae2e-6abb97a2a532")
+	)
+	(text "Starter"
+		(exclude_from_sim no)
+		(at 37.338 332.994 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+			)
+		)
+		(uuid "a90b912d-1a0b-4ee9-86aa-64421045a251")
+	)
+	(text "Power Things"
+		(exclude_from_sim no)
+		(at 93.472 413.258 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+			)
+		)
+		(uuid "fd591964-2f7b-43e8-8ecb-ed238b842cdc")
+	)
+	(junction
+		(at 129.54 327.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "14046507-6e77-47f0-9066-a50f26de0571")
+	)
+	(junction
+		(at 214.63 377.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "36bde962-16ce-4be5-b8eb-6a298743a0cb")
+	)
+	(junction
+		(at 35.56 398.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5ca586ca-749f-406a-adfd-96e27fd2f164")
+	)
+	(junction
+		(at 264.16 387.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5e4cc650-da5a-4a87-a042-a59a9c1fbb5c")
+	)
+	(junction
+		(at 77.47 377.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "71a226e5-16de-4539-92ad-70a6290cc05d")
+	)
+	(junction
+		(at 264.16 381)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a6d2d786-15b4-4170-b5dd-a82ec9cf20ed")
+	)
+	(junction
+		(at 237.49 374.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aeddde38-4d3f-4244-93dd-32b0b7a30f5c")
+	)
+	(junction
+		(at 264.16 374.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bd88fb2b-ca70-429e-979d-f3b0358e400d")
+	)
+	(junction
+		(at 129.54 317.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bf09cd46-0f7b-4569-b35a-b0ada3552505")
+	)
+	(junction
+		(at 87.63 377.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f72b41cd-3e87-467f-80e1-3283f8754c94")
+	)
+	(junction
+		(at 214.63 367.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fb276e30-c3db-416a-8d0c-d6a680842494")
+	)
+	(junction
+		(at 266.7 353.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fb719f68-d770-47e7-96c5-7b76bf411e23")
+	)
+	(no_connect
+		(at 38.1 302.26)
+		(uuid "46c87a54-29c7-4a1b-85e9-d813da411449")
+	)
+	(no_connect
+		(at 241.3 363.22)
+		(uuid "5dc6b6f3-b8a4-4b2c-b12d-eb93cbab4039")
+	)
+	(no_connect
+		(at 62.23 388.62)
+		(uuid "6d3ca8e9-c0f1-4ecc-8a14-5872898de18b")
+	)
+	(no_connect
+		(at 187.96 377.19)
+		(uuid "a1fab450-00b1-48f8-8e28-8562e1f0a920")
+	)
+	(no_connect
+		(at 102.87 327.66)
+		(uuid "b3d10341-f337-4fc3-9a61-f06def80a205")
+	)
+	(no_connect
+		(at 77.47 351.79)
+		(uuid "b7c89d30-a660-4642-9a8b-fd408cee34b4")
+	)
+	(wire
+		(pts
+			(xy 275.59 374.65) (xy 264.16 374.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03709b0f-bfb3-4372-b2ca-6e4a67f03684")
+	)
+	(wire
+		(pts
+			(xy 158.75 397.51) (xy 280.67 397.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0392b7eb-ec4f-4fdc-b80d-a7ef8c1c3100")
+	)
+	(wire
+		(pts
+			(xy 191.77 314.96) (xy 191.77 318.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06e5cca5-05c5-46b1-b672-7b98b27c95ee")
+	)
+	(wire
+		(pts
+			(xy 160.02 325.12) (xy 208.28 325.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11704d50-178d-4145-879e-bec044c5adbd")
+	)
+	(wire
+		(pts
+			(xy 199.39 317.5) (xy 231.14 317.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1297ae56-35a0-44d6-8b84-1adcab03f7c7")
+	)
+	(wire
+		(pts
+			(xy 214.63 363.22) (xy 214.63 367.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1646ce61-d675-45a4-b025-ae0aaeb83da5")
+	)
+	(wire
+		(pts
+			(xy 264.16 393.7) (xy 237.49 393.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "180a34e7-be5c-4267-b146-d8c9de3331a6")
+	)
+	(wire
+		(pts
+			(xy 165.1 372.11) (xy 147.32 372.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "186fd537-3808-42bd-8903-745a3664ba50")
+	)
+	(wire
+		(pts
+			(xy 241.3 349.25) (xy 241.3 353.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1915c151-3b07-4981-a3b4-7e0af81411e4")
+	)
+	(wire
+		(pts
+			(xy 264.16 387.35) (xy 264.16 393.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b30ea0c-0c8c-44e4-82cd-1efb12867749")
+	)
+	(wire
+		(pts
+			(xy 85.09 398.78) (xy 62.23 398.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bc13acc-2b70-474b-be12-10cce5962911")
+	)
+	(wire
+		(pts
+			(xy 170.18 372.11) (xy 170.18 364.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f625601-3df4-4bb7-8079-bda43dc63e6f")
+	)
+	(wire
+		(pts
+			(xy 91.44 367.03) (xy 91.44 368.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "217253ca-1f1e-4fb7-9cb3-9d78bdca0d08")
+	)
+	(wire
+		(pts
+			(xy 208.28 309.88) (xy 231.14 309.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29cffbbe-99ef-46b5-b5be-7c2000eaaac4")
+	)
+	(wire
+		(pts
+			(xy 158.75 384.81) (xy 158.75 397.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2afb1c06-a07d-4adf-b38e-8e465d1b42a6")
+	)
+	(wire
+		(pts
+			(xy 264.16 374.65) (xy 233.045 374.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e32dfc1-2538-4172-a171-52d2b3b6d739")
+	)
+	(wire
+		(pts
+			(xy 293.37 367.03) (xy 217.17 367.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32c70fdb-514a-492d-b862-13d719142171")
+	)
+	(wire
+		(pts
+			(xy 191.77 314.96) (xy 231.14 314.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33e6615b-19a4-42ad-bcd4-82716f888c19")
+	)
+	(wire
+		(pts
+			(xy 208.28 309.88) (xy 208.28 325.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34f35a42-6d12-449a-89f1-5bf702917a2f")
+	)
+	(wire
+		(pts
+			(xy 199.39 302.26) (xy 199.39 317.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3572ab61-de7b-4a83-96e1-3dc1a546c918")
+	)
+	(wire
+		(pts
+			(xy 87.63 377.19) (xy 88.9 377.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "398c53be-31d8-4ab4-b6f5-9a8fd0a653b0")
+	)
+	(wire
+		(pts
+			(xy 147.32 384.81) (xy 158.75 384.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3eb91c46-13bc-4a0b-b422-fec9fbbb8c14")
+	)
+	(wire
+		(pts
+			(xy 85.09 393.7) (xy 85.09 398.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f0d0d1a-ac86-478f-9741-6c793be2a7e0")
+	)
+	(wire
+		(pts
+			(xy 147.32 382.27) (xy 162.56 382.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3feff6b0-2e26-4859-a4d7-1be15a2b870a")
+	)
+	(wire
+		(pts
+			(xy 270.51 378.46) (xy 307.34 378.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "417331cf-5efe-4260-bce5-739084ab7266")
+	)
+	(wire
+		(pts
+			(xy 128.27 327.66) (xy 134.62 327.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "444fc664-ff33-4127-a6ba-b079e91da9d3")
+	)
+	(wire
+		(pts
+			(xy 213.36 367.03) (xy 214.63 367.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48d4d2a2-51ed-431e-80a3-4654fe3f1ef8")
+	)
+	(wire
+		(pts
+			(xy 179.07 308.61) (xy 179.07 312.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b25c3d7-50b7-4c95-81cd-13884aa96a58")
+	)
+	(wire
+		(pts
+			(xy 160.02 299.72) (xy 214.63 299.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fa04d8d-0cb9-4b01-9021-d289c3a4e4c7")
+	)
+	(wire
+		(pts
+			(xy 213.36 377.19) (xy 214.63 377.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "504292a5-0104-45b9-9b1e-15f88f24f076")
+	)
+	(wire
+		(pts
+			(xy 35.56 388.62) (xy 36.83 388.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "539e3ea7-4e04-4d51-bd81-99e4a60496be")
+	)
+	(wire
+		(pts
+			(xy 293.37 367.03) (xy 293.37 383.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56f1c7cf-3ea8-44c0-b505-4e43ac612dec")
+	)
+	(wire
+		(pts
+			(xy 187.96 372.11) (xy 170.18 372.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a73c9c9-3465-4627-906f-ed34af147b16")
+	)
+	(wire
+		(pts
+			(xy 270.51 353.06) (xy 266.7 353.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ba051a7-34b7-4260-b437-9eac83b2ef69")
+	)
+	(wire
+		(pts
+			(xy 148.59 391.16) (xy 160.02 391.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ef1d550-1709-4fb4-8426-f28b27047482")
+	)
+	(wire
+		(pts
+			(xy 160.02 391.16) (xy 160.02 396.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fad13b7-4c34-44eb-9ac2-cf9fd5a8d5e2")
+	)
+	(wire
+		(pts
+			(xy 77.47 377.19) (xy 78.74 377.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "653869c0-caf3-4823-ba40-cc66a3444bb7")
+	)
+	(wire
+		(pts
+			(xy 279.4 381) (xy 279.4 396.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69231b44-607b-46d6-bd8f-5f3c31228926")
+	)
+	(wire
+		(pts
+			(xy 35.56 391.16) (xy 35.56 388.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69f536c9-8dfa-413e-8687-ae7e1d373e8d")
+	)
+	(wire
+		(pts
+			(xy 97.79 307.34) (xy 97.79 322.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6af873fd-be21-4f5f-b66b-6f89afd9f2e8")
+	)
+	(wire
+		(pts
+			(xy 134.62 303.53) (xy 134.62 327.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c4ba6c4-298b-4972-b3fe-63095d0cb34d")
+	)
+	(wire
+		(pts
+			(xy 148.59 387.35) (xy 148.59 388.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "720c8ced-316f-444c-9476-98d884985c04")
+	)
+	(wire
+		(pts
+			(xy 170.18 364.49) (xy 147.32 364.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73728893-8653-49e6-949b-9d07c7e649f2")
+	)
+	(wire
+		(pts
+			(xy 128.27 317.5) (xy 129.54 317.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73847064-a439-4a1d-a081-b8122769a271")
+	)
+	(wire
+		(pts
+			(xy 214.63 299.72) (xy 214.63 320.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7aa09551-c502-41b0-af6f-2373dbe4680f")
+	)
+	(wire
+		(pts
+			(xy 162.56 393.7) (xy 229.87 393.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ccda117-2dd7-40b5-9f44-47d3f51e4571")
+	)
+	(wire
+		(pts
+			(xy 217.17 377.19) (xy 214.63 377.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d34f8c8-f703-4467-9b09-036f0b2dfe0f")
+	)
+	(wire
+		(pts
+			(xy 275.59 349.25) (xy 275.59 374.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e92c050-4ba0-4d91-9a04-8b2361ec0e72")
+	)
+	(wire
+		(pts
+			(xy 73.66 364.49) (xy 73.66 377.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "970b2533-ef6f-43a8-b297-c569f2fc7e4e")
+	)
+	(wire
+		(pts
+			(xy 43.18 307.34) (xy 97.79 307.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0397ce7-fa7e-4f7d-ab48-a08cd32ddc37")
+	)
+	(wire
+		(pts
+			(xy 229.87 381) (xy 165.1 381)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a31a8420-16b6-4034-a8b5-08b00e48ec5a")
+	)
+	(wire
+		(pts
+			(xy 160.02 302.26) (xy 199.39 302.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a467a122-fcd3-46d7-9586-5db5a95d309a")
+	)
+	(wire
+		(pts
+			(xy 165.1 372.11) (xy 165.1 381)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5451942-fbb1-4446-99c9-7ba849d5420b")
+	)
+	(wire
+		(pts
+			(xy 97.79 322.58) (xy 102.87 322.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6e05e89-a738-47ab-ad11-5ca8391ebcb8")
+	)
+	(wire
+		(pts
+			(xy 179.07 308.61) (xy 160.02 308.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad3f5f4f-5a9d-4831-8c59-4f25f19616b7")
+	)
+	(wire
+		(pts
+			(xy 215.9 363.22) (xy 214.63 363.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afad8813-9db5-43ff-bcfa-57c928f21de8")
+	)
+	(wire
+		(pts
+			(xy 148.59 375.92) (xy 148.59 369.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b40c424d-1a56-4c3c-9ab2-ec45335880e1")
+	)
+	(wire
+		(pts
+			(xy 86.36 377.19) (xy 87.63 377.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5716c60-87a2-462e-827e-15ee9c81109b")
+	)
+	(wire
+		(pts
+			(xy 73.66 377.19) (xy 77.47 377.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b781d1c8-13f8-452e-92d4-b3299d2cf36c")
+	)
+	(wire
+		(pts
+			(xy 280.67 375.92) (xy 307.34 375.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba1a53ca-bce2-4aeb-8140-60e1dae7a891")
+	)
+	(wire
+		(pts
+			(xy 217.17 367.03) (xy 217.17 377.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc4d070b-01cb-4e05-bc63-a3bac6895243")
+	)
+	(wire
+		(pts
+			(xy 264.16 374.65) (xy 264.16 381)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd0b396f-0e13-4e4a-85c1-1e12fa5c2c6d")
+	)
+	(wire
+		(pts
+			(xy 275.59 349.25) (xy 241.3 349.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c01774e2-ea08-4fc7-bd4a-4258a0d8d8f0")
+	)
+	(wire
+		(pts
+			(xy 241.3 358.14) (xy 240.03 358.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2894127-310e-48ca-bc9b-3828fb44c5cd")
+	)
+	(wire
+		(pts
+			(xy 264.16 381) (xy 264.16 387.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c376b904-1d6a-4667-b887-df86d0bf4f73")
+	)
+	(wire
+		(pts
+			(xy 270.51 353.06) (xy 270.51 378.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c595dc25-0cea-4bc8-b5a2-2a97b76178ac")
+	)
+	(wire
+		(pts
+			(xy 266.7 355.6) (xy 266.7 353.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c938d7ac-e6f4-4a0a-a233-c3d0e95078c5")
+	)
+	(wire
+		(pts
+			(xy 64.77 393.7) (xy 62.23 393.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbce4fe3-11af-4046-8a45-eed5a62fe604")
+	)
+	(wire
+		(pts
+			(xy 36.83 398.78) (xy 35.56 398.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc1484bc-e0ef-4e4d-a4d2-ec1807de858e")
+	)
+	(wire
+		(pts
+			(xy 162.56 382.27) (xy 162.56 393.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd359c36-022f-4a11-a198-55fa099964ec")
+	)
+	(wire
+		(pts
+			(xy 264.16 387.35) (xy 237.49 387.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd711c39-38db-4f1c-a578-b0f61ad91acc")
+	)
+	(wire
+		(pts
+			(xy 39.37 364.49) (xy 73.66 364.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfcc2a82-8756-42dd-a26e-a058c35e536e")
+	)
+	(wire
+		(pts
+			(xy 134.62 303.53) (xy 43.18 303.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfdc3d9b-604a-4a58-9703-95d781a8500f")
+	)
+	(wire
+		(pts
+			(xy 280.67 375.92) (xy 280.67 397.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0dc4779-2210-44ba-807b-a2cd8498c011")
+	)
+	(wire
+		(pts
+			(xy 214.63 320.04) (xy 231.14 320.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d27f34fa-be58-4be4-8d6f-9468b4a158d2")
+	)
+	(wire
+		(pts
+			(xy 237.49 381) (xy 264.16 381)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e19bd282-cb41-4eee-b5a5-b744beb9afe0")
+	)
+	(wire
+		(pts
+			(xy 293.37 383.54) (xy 307.34 383.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e445e0a4-c617-42e3-a9ee-38e575668509")
+	)
+	(wire
+		(pts
+			(xy 160.02 318.77) (xy 191.77 318.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eae6fad9-71f3-4988-bc09-d17ece313ec6")
+	)
+	(wire
+		(pts
+			(xy 129.54 320.04) (xy 129.54 317.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebe74051-4519-40b3-9781-2f2779a51cbe")
+	)
+	(wire
+		(pts
+			(xy 214.63 374.65) (xy 214.63 377.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecb998c7-e09e-4b92-9fab-b38e13bf4a3c")
+	)
+	(wire
+		(pts
+			(xy 279.4 381) (xy 307.34 381)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecd48f84-9724-46ef-93b3-7ecb9365d94b")
+	)
+	(wire
+		(pts
+			(xy 179.07 312.42) (xy 231.14 312.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f527cffc-850d-417d-ba05-db380429d612")
+	)
+	(wire
+		(pts
+			(xy 229.87 387.35) (xy 148.59 387.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f674e872-7bd5-4610-a123-b7e76f71e8b5")
+	)
+	(wire
+		(pts
+			(xy 160.02 396.24) (xy 279.4 396.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f73b93ad-43e9-47a6-8c26-fc48442a6533")
+	)
+	(wire
+		(pts
+			(xy 148.59 369.57) (xy 147.32 369.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f905d6c4-0db0-4a65-8439-d72e41b317d8")
+	)
+	(wire
+		(pts
+			(xy 147.32 375.92) (xy 148.59 375.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa2c07e5-5c0e-4bbe-91fa-44a286f06c22")
+	)
+	(label "12V_in"
+		(at 39.37 355.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "04bc5ccf-e24b-48c2-a65b-72ca0ab78c4d")
+	)
+	(label "Fuel_Pump_Relay"
+		(at 304.8 378.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "09884bce-996a-47ac-b6df-98a1e0231626")
+	)
+	(label "Ignition_Coil"
+		(at 307.34 381 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0e07cb84-bd72-4377-964d-68188c7927c5")
+	)
+	(label "12V_in"
+		(at 82.55 351.79 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "169b9e2a-cd1a-4bbb-b59a-3e0df540b090")
+	)
+	(label "O2 Nernst"
+		(at 229.87 309.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1c67d494-292a-4ce3-aa49-3f627c968bdb")
+	)
+	(label "Post_Shutdown_12V"
+		(at 62.23 393.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1c73c0fc-df42-4ee6-b9c5-13bc6e0c142e")
+	)
+	(label "O2_Heater"
+		(at 229.87 374.65 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "34531d29-0830-4588-888c-e05a46403061")
+	)
+	(label "Fans_Relay"
+		(at 307.34 383.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "36dcfeb1-f0c6-4c15-8f41-e0c00dcce462")
+	)
+	(label "Post_Shutdown_12V"
+		(at 102.87 317.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3fa2c64e-afea-42f2-ab85-a6f92b52d12a")
+	)
+	(label "Ignition_12V"
+		(at 39.37 370.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4a6e071f-8d39-46a5-a28c-a5657fc627a0")
+	)
+	(label "Ignition_12V"
+		(at 266.7 363.22 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5a4072f7-9235-4317-89e6-4f85c72952f1")
+	)
+	(label "Coolant_Temp"
+		(at 231.14 312.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "740664ca-205c-4327-bd5e-719f52546bfd")
+	)
+	(label "MAP2"
+		(at 231.14 317.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a2fa4973-a0eb-4c3b-a67e-d376a8ad29ff")
+	)
+	(label "12V_in"
+		(at 39.37 361.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a59349c7-bdf2-4087-971d-08955dbfbfd3")
+	)
+	(label "Ignition_12V"
+		(at 43.18 300.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a711205a-f7cc-4ab9-b55f-5d97ff53044f")
+	)
+	(label "Injectors"
+		(at 304.8 375.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "adfb8f42-c66d-4113-a39b-742b58cd4235")
+	)
+	(label "Post_Shutdown_12V"
+		(at 240.03 358.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c2c40652-dda7-44c8-98f4-65bc845c173a")
+	)
+	(label "Ignition_12V"
+		(at 35.56 388.62 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d25282c8-83a6-4df8-ac74-cd2284ca9882")
+	)
+	(label "Post_Shutdown_12V"
+		(at 39.37 368.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d28bd1bc-bba6-494c-85ad-747d555760b5")
+	)
+	(label "Post_Shutdown_12V"
+		(at 180.34 367.03 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e1bb3bcb-f6df-4ecd-a59c-cceb4ccde698")
+	)
+	(label "O2_Heater"
+		(at 160.02 327.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e487c27c-d91b-441a-8d49-b023e5e2a873")
+	)
+	(label "Intake_Air_Temp"
+		(at 229.87 314.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f78d56f7-ae86-4675-92a2-d57aaa670f47")
+	)
+	(label "Post_Shutdown_12V"
+		(at 87.63 351.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f79e82e2-87b2-4f0a-8176-2185c5d6c204")
+	)
+	(label "MAP1"
+		(at 231.14 320.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fd254483-206b-4a4c-a627-4ab34bbf8f9c")
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 43.18 309.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0451618a-5f7b-42ee-8daf-aa0c91ea8cc2")
+		(property "Reference" "#PWR061"
+			(at 43.18 314.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Chassis GND"
+			(at 43.0531 313.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 311.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 311.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 43.18 309.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "66638621-b240-46ca-a3aa-b7f4c509eccd")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "#PWR061")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "#PWR061")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 160.02 311.15 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0659179c-9c36-4d07-a905-36382c513e59")
+		(property "Reference" "#PWR081"
+			(at 166.37 311.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 159.766 309.118 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 311.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 311.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 160.02 311.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aa8761c1-7e3f-4181-ac66-cac92b3e6fd3")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "#PWR081")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "#PWR081")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 142.24 382.27 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "07636ba5-2107-4559-a69e-ac37c4e98449")
+		(property "Reference" "J25"
+			(at 142.24 375.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Injectors"
+			(at 135.128 382.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "DF63M_2P_3_96DS_01_:CONN_DF63M-2P-3.96DS01_HIR"
+			(at 142.24 382.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 382.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 142.24 382.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "28d01da0-2f38-4936-bf85-c5e8e9747fa7")
+		)
+		(pin "1"
+			(uuid "505a081a-960c-446f-b722-27d107cff557")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "J25")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "J25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 82.55 377.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0bef14bd-a04f-4204-88ab-c0496aead7b1")
+		(property "Reference" "D18"
+			(at 82.55 370.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 82.55 373.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 82.55 377.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 82.55 377.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 82.55 377.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 82.55 377.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 82.55 377.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "23b01e82-9e84-43a1-add9-a3b07348db00")
+		)
+		(pin "2"
+			(uuid "d94b222b-d451-4695-8af1-dd41e7bc46bc")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "D18")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "D18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 147.32 378.46 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "19cf23d8-49c2-41f8-a7e7-8f617134963f")
+		(property "Reference" "#PWR060"
+			(at 152.4 378.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Chassis GND"
+			(at 151.13 378.5869 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 378.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 378.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 147.32 378.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "40eb7fd8-7695-4231-b876-404dd3bad193")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "#PWR060")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "#PWR060")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 160.02 321.31 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1aa2e538-cf14-45cb-9527-fbd58a8d81bc")
+		(property "Reference" "#PWR082"
+			(at 166.37 321.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 159.766 319.278 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 321.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 321.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 160.02 321.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e0bade7f-26a6-433e-98b9-d1202f72dc00")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "#PWR082")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "#PWR082")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 143.51 391.16 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1c51d725-f9a5-4ad5-a1cb-8742ba6d572a")
+		(property "Reference" "J5"
+			(at 140.97 391.1599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Ignition_Coil"
+			(at 151.638 401.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "DF63_4P_3_96DS:HRS_DF63-4P-3.96DS"
+			(at 143.51 391.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 391.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 143.51 391.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "06c00204-5517-4dd1-8aa0-a4bb0b9133a1")
+		)
+		(pin "1"
+			(uuid "6a675b6e-ab15-44e4-be31-7fc34079d760")
+		)
+		(pin "2"
+			(uuid "354ed9a7-291e-4783-9ff0-ceacd7de056b")
+		)
+		(pin "4"
+			(uuid "de02cd6a-5eec-4f84-90c8-859377b94850")
+		)
+		(instances
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 34.29 361.95 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "283e08bb-a722-48c6-b6bb-842b99d08931")
+		(property "Reference" "J12"
+			(at 34.29 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "KillSwitches"
+			(at 25.146 363.728 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Molex-CLIK-Mate-P1.5mm:Molex_CLIK-Mate_502585-0270_1x02-1MP_P1.50mm_Horizontal"
+			(at 34.29 361.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 361.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 34.29 361.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5b14f03e-6745-4436-acd0-64893f67aab6")
+		)
+		(pin "1"
+			(uuid "f1b5c641-8c03-4beb-8898-c4ac7151c1fb")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "J12")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "J12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 266.7 359.41 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2dca9aee-e773-4114-b199-d8f820da7303")
+		(property "Reference" "D21"
+			(at 269.24 358.1399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 269.24 360.6799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 266.7 359.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 359.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 266.7 359.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 266.7 359.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 266.7 359.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ce3933c5-1e57-4b7f-a40d-d870b10a688b")
+		)
+		(pin "2"
+			(uuid "eb51aece-ac3b-4b6c-9465-c8453585947f")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "D21")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "D21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 35.56 394.97 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "356c9cb7-7bd1-43c2-b1c3-96fc1dc56749")
+		(property "Reference" "D20"
+			(at 41.91 394.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 39.37 394.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 35.56 394.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 394.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 35.56 394.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 35.56 394.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 35.56 394.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef862fe3-534f-4d67-a65a-f22adfac4257")
+		)
+		(pin "2"
+			(uuid "32c85650-f037-4253-a9d4-43f07050ffef")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "D20")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "D20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 154.94 302.26 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "482bec6b-c8d5-40b7-82dd-9e91865616f0")
+		(property "Reference" "_9"
+			(at 157.226 263.398 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MAP"
+			(at 150.876 302.514 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FSAE PCBs:DF63M-3P"
+			(at 154.94 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 154.94 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6368c143-08ac-46ee-b39a-96e26d6d4fcf")
+		)
+		(pin "3"
+			(uuid "fbd1a9ce-b66f-40c9-a61a-74307c4d4f03")
+		)
+		(pin "2"
+			(uuid "b7f14324-19e1-4daa-9415-29deefee0fc1")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "_9")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "_9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 92.71 398.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "49be2582-9055-40ef-9a61-357531578982")
+		(property "Reference" "#PWR084"
+			(at 92.71 403.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Chassis GND"
+			(at 92.583 402.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 92.71 400.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 400.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 92.71 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "02cc662a-64aa-400e-9cf9-c45a54720f38")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "#PWR084")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "#PWR084")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 34.29 368.3 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4c5f3615-82ff-4afe-a8df-a8b0103c89ec")
+		(property "Reference" "J13"
+			(at 34.29 361.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Ignition"
+			(at 28.956 368.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Molex-CLIK-Mate-P1.5mm:Molex_CLIK-Mate_502585-0270_1x02-1MP_P1.50mm_Horizontal"
+			(at 34.29 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 34.29 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8a340d93-386d-489e-aac8-9ced0c7ac507")
+		)
+		(pin "1"
+			(uuid "3b84f092-6cb4-490d-a343-49a3473eb3d7")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "J13")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "J13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 142.24 369.57 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4dfe2138-1d21-4d29-b7b0-88a4b7af5873")
+		(property "Reference" "J19"
+			(at 142.24 363.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Pingle_fuel_switch"
+			(at 133.096 371.348 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "DF63M_2P_3_96DS_01_:CONN_DF63M-2P-3.96DS01_HIR"
+			(at 142.24 369.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 369.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 142.24 369.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f98620b7-3261-497d-a92d-743443a60eba")
+		)
+		(pin "1"
+			(uuid "d2b3ba40-2379-480e-a4b7-6534daebd16d")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "J19")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "J19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 215.9 363.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "523def4d-f45e-4f43-94bd-f5982d3fa641")
+		(property "Reference" "#PWR085"
+			(at 215.9 369.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 217.932 362.966 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 215.9 363.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 363.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 215.9 363.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "14e3633a-97cc-4c94-a8ca-251803a17c4b")
+		)
+		(instances
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "#PWR085")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 97.79 396.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "56d12481-b1b6-4f7a-b66c-7af6b4e46349")
+		(property "Reference" "_11"
+			(at 95.504 357.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ECU Power and GNDs"
+			(at 110.49 395.986 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FSAE PCBs:DF63M-3P"
+			(at 97.79 396.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 396.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 97.79 396.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "76f2db44-cbb3-4497-a94d-f95826772277")
+		)
+		(pin "3"
+			(uuid "20598b47-c613-46f0-8be5-61f4572282ef")
+		)
+		(pin "2"
+			(uuid "3734fde7-6989-4703-baa7-ad287ba366bc")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "_11")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "_11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 312.42 378.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "67085f71-43dc-4653-9f78-1d72db2f9c98")
+		(property "Reference" "J4"
+			(at 314.96 378.4599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Engine_Things"
+			(at 304.292 388.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "DF63_4P_3_96DS:HRS_DF63-4P-3.96DS"
+			(at 312.42 378.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 312.42 378.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 312.42 378.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "4178ffc7-96f9-4c9d-a01e-6023c74ae755")
+		)
+		(pin "1"
+			(uuid "4d452729-5ed3-49cf-a35a-46ed8b7b6fd3")
+		)
+		(pin "2"
+			(uuid "b12f7dc5-83b5-4556-9257-caa466edc0a5")
+		)
+		(pin "4"
+			(uuid "ee2d23ee-bd24-495b-b75a-d142b5a92ede")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 236.22 314.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6910c7a1-3e02-48e2-b9cd-bae0de583e9c")
+		(property "Reference" "J3"
+			(at 238.76 313.6899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Sensors"
+			(at 238.76 316.2299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_Molex:Molex_CLIK-Mate_502585-0570_1x05-1MP_P1.50mm_Horizontal"
+			(at 236.22 314.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 314.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 236.22 314.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "07b360f7-8d1f-4fae-a439-c6f3c47ab438")
+		)
+		(pin "2"
+			(uuid "3fbaa751-2134-40f9-abc8-60cd0313c1a8")
+		)
+		(pin "3"
+			(uuid "79e8924e-bc58-43d7-81f2-ceed999b183e")
+		)
+		(pin "5"
+			(uuid "67a375ff-4fc8-4176-9d91-70d35b2390e7")
+		)
+		(pin "4"
+			(uuid "a711d6d2-7722-42b4-9142-f7c050276519")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 38.1 307.34 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "77ba8496-7999-421d-9470-3da8ee754f79")
+		(property "Reference" "J26"
+			(at 38.1 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Starter_Solenoid"
+			(at 29.21 307.848 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "DF63M_2P_3_96DS_01_:CONN_DF63M-2P-3.96DS01_HIR"
+			(at 38.1 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 38.1 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "eb3d85da-7fd6-4100-821d-af892d408167")
+		)
+		(pin "1"
+			(uuid "e46897a4-2898-40c1-8f54-f5dfd7c21fbc")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "J26")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "J26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FSAE Engine PCBs:PRY4-12V-900-1C-EF")
+		(at 200.66 372.11 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "79c7af58-039b-431b-a2d7-694c6bfa5f71")
+		(property "Reference" "K9"
+			(at 200.66 359.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fans Relay"
+			(at 200.66 361.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FSAE PCBs:Relay( PRY412V9001CEF)"
+			(at 200.66 372.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PRY4-12V-900-1C-EF_Same_Sky_-Formerly_CUI_Devices-.pdf"
+			(at 200.66 372.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "General Purpose Relay SPDT (1 Form C) 12VDC Coil Through Hole"
+			(at 200.66 372.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PRY4-12V-900-1C-EF_Same_Sky_-Formerly_CUI_Devices-.pdf"
+			(at 200.66 372.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky (Formerly CUI Devices)"
+			(at 200.66 372.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "19.8mm"
+			(at 200.66 372.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "PRY4-12V-900-1C-EF"
+			(at 200.66 372.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.0"
+			(at 200.66 372.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PRY4-12V-900-1C-EF/Same+Sky/view-part/"
+			(at 200.66 372.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 200.66 372.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "C2"
+			(uuid "f6a645df-db19-4228-ad68-0f6a390adb7e")
+		)
+		(pin "COM"
+			(uuid "c806053f-65aa-4cb2-b558-f8bffb609e6e")
+		)
+		(pin "NO"
+			(uuid "06868f0a-ba18-44df-9426-5167eab5e8fd")
+		)
+		(pin "NC"
+			(uuid "fe45a380-3e4e-44cb-b64f-3e44c315c856")
+		)
+		(pin "C1"
+			(uuid "084e5f43-322f-48dc-8a22-f1e8fd1b6481")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "K9")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "K9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 154.94 308.61 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7d054770-fa17-4b7b-99a6-8dd6b01b5784")
+		(property "Reference" "J20"
+			(at 154.94 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Coolant_Temp"
+			(at 145.796 310.388 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Molex-CLIK-Mate-P1.5mm:Molex_CLIK-Mate_502585-0270_1x02-1MP_P1.50mm_Horizontal"
+			(at 154.94 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 154.94 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "51a25d9e-25bb-4460-8d71-eccdab75cb3f")
+		)
+		(pin "1"
+			(uuid "81918524-59a3-4ecf-8299-b4b09b4dbd89")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "J20")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "J20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 129.54 317.5 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7f52f6ed-9d5a-4163-8bff-415829689e5a")
+		(property "Reference" "#PWR059"
+			(at 129.54 312.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Chassis GND"
+			(at 129.667 313.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 316.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 316.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 129.54 317.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c0589de2-58eb-44b2-b738-b1d754c616ec")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "#PWR059")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "#PWR059")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 34.29 355.6 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "872e3112-b1a2-4d22-9291-539fc116b281")
+		(property "Reference" "J16"
+			(at 34.29 349.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "V_in"
+			(at 25.146 357.378 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FSAE PCBs:DF63M-3P"
+			(at 34.29 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 34.29 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3708d080-e99c-44c9-a737-049e7f3ad6d6")
+		)
+		(pin "1"
+			(uuid "35f95ede-eef5-42ab-9176-565718ca886e")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "J16")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "J16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 39.37 358.14 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8ff0c896-4ce5-415c-89c9-f0d9874f1815")
+		(property "Reference" "#PWR058"
+			(at 44.45 358.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Chassis GND"
+			(at 43.18 358.2669 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 358.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 358.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 39.37 358.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1c5f0711-87ac-4fac-889d-6592084e82ce")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "#PWR058")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "#PWR058")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 142.24 361.95 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "97eeeadc-f91e-4177-ba45-e33d8ac36733")
+		(property "Reference" "J22"
+			(at 142.24 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Rad_Fan"
+			(at 133.096 363.728 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "DF63M_2P_3_96DS_01_:CONN_DF63M-2P-3.96DS01_HIR"
+			(at 142.24 361.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 361.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 142.24 361.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9b73dc71-4a9e-4939-b971-fa7ca5520284")
+		)
+		(pin "1"
+			(uuid "68318894-ed7f-4bfe-92ae-6268db108136")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "J22")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "J22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 35.56 398.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9f54340e-a4c3-46fa-9526-9a375e86d30f")
+		(property "Reference" "#PWR057"
+			(at 35.56 403.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Chassis GND"
+			(at 35.4331 402.59 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 35.56 400.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 400.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 35.56 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b169d9b0-36ba-4a63-8061-241ef903e445")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "#PWR057")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "#PWR057")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 148.59 396.24 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9f870240-6a0c-4901-b1b2-efc7eacaacd8")
+		(property "Reference" "#PWR063"
+			(at 153.67 396.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Chassis GND"
+			(at 152.4 396.3669 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 149.86 396.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 396.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 148.59 396.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "33a81e6b-ba37-44f5-a1e9-b7904fe6cd50")
+		)
+		(instances
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "#PWR063")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 233.68 393.7 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a03836d9-31fb-4791-a8f8-685e4b988afd")
+		(property "Reference" "F32"
+			(at 233.68 387.35 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Injector 5A"
+			(at 233.68 389.89 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FSAE PCBs:Little Fuse (01530008)"
+			(at 233.68 395.478 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 233.68 393.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 233.68 393.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ae1bd029-c598-47d2-a85d-4b3ff5aa37d7")
+		)
+		(pin "1"
+			(uuid "e4b490a1-9c3a-4bc7-88f9-7e619a40647e")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "F32")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "F32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 214.63 370.84 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a124f4a2-50c0-4b44-9e41-8761f8a71303")
+		(property "Reference" "D14"
+			(at 217.17 369.5699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 217.17 372.1099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 214.63 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 214.63 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 214.63 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 214.63 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "904df16c-eb00-4316-ad03-1d7cfd759eba")
+		)
+		(pin "2"
+			(uuid "878c5455-adc5-4cf4-9e83-d280968c8b7c")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "D14")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "D14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 233.68 381 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a361f7d4-58ef-4709-807f-081cf52eeaa9")
+		(property "Reference" "F30"
+			(at 233.68 374.65 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fuel 5A"
+			(at 233.68 377.952 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FSAE PCBs:Little Fuse (01530008)"
+			(at 233.68 382.778 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 233.68 381 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 233.68 381 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "047c2900-c09f-41a3-b541-8c79d3718ae9")
+		)
+		(pin "1"
+			(uuid "73e61704-3186-49cc-b3fa-fece3adeb918")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "F30")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "F30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 233.68 387.35 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a3b48463-9ef4-41df-806a-b6205d35500e")
+		(property "Reference" "F31"
+			(at 233.68 381 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Ignition 5A"
+			(at 233.68 383.54 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FSAE PCBs:Little Fuse (01530008)"
+			(at 233.68 389.128 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 233.68 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 233.68 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "fa4951ea-9441-4421-b8ef-e37c6a743e39")
+		)
+		(pin "1"
+			(uuid "476e2850-aa84-4b6f-9a5e-9ed09505e4ab")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "F31")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "F31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 88.9 393.7 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b0602df5-c918-4846-ac8a-62d3340d0796")
+		(property "Reference" "F33"
+			(at 88.9 387.35 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5A ECU fuse"
+			(at 88.9 389.89 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FSAE PCBs:Little Fuse (01530008)"
+			(at 88.9 395.478 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 393.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 88.9 393.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2bbae75b-30b7-4e26-894f-74696715ab2e")
+		)
+		(pin "1"
+			(uuid "d0f73fb7-ede9-404c-88cf-ebe5dfa2a776")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "F33")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "F33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FSAE Engine PCBs:PRY4-12V-900-1C-EF")
+		(at 82.55 364.49 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b34ac9b8-8269-420f-b0a9-33af67665668")
+		(property "Reference" "K2"
+			(at 91.44 363.2199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Shutdown Relay"
+			(at 91.44 365.7599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "FSAE PCBs:Relay( PRY412V9001CEF)"
+			(at 82.55 364.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PRY4-12V-900-1C-EF_Same_Sky_-Formerly_CUI_Devices-.pdf"
+			(at 82.55 364.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "General Purpose Relay SPDT (1 Form C) 12VDC Coil Through Hole"
+			(at 82.55 364.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PRY4-12V-900-1C-EF_Same_Sky_-Formerly_CUI_Devices-.pdf"
+			(at 82.55 364.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky (Formerly CUI Devices)"
+			(at 82.55 364.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "19.8mm"
+			(at 82.55 364.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "PRY4-12V-900-1C-EF"
+			(at 82.55 364.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.0"
+			(at 82.55 364.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PRY4-12V-900-1C-EF/Same+Sky/view-part/"
+			(at 82.55 364.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 82.55 364.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "C2"
+			(uuid "a039a41a-264c-4f5c-bc81-58a862fdbbe1")
+		)
+		(pin "NC"
+			(uuid "b258c405-fd19-4cd5-bcf7-78b2bf272072")
+		)
+		(pin "COM"
+			(uuid "85c62cbd-886a-4178-bc3e-454463d67a06")
+		)
+		(pin "C1"
+			(uuid "ccb46781-388a-4c2b-8869-396d1e609a82")
+		)
+		(pin "NO"
+			(uuid "bbb1b917-4f4f-4e58-98c7-609812e6ad6f")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "K2")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "K2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 148.59 393.7 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bb12939c-cf31-439c-a540-7a918aac9866")
+		(property "Reference" "#PWR080"
+			(at 154.94 393.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 148.336 391.668 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 393.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 393.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 148.59 393.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "04c3d40e-3c1e-4949-9753-4b692873a316")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "#PWR080")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "#PWR080")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 233.68 374.65 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bdbb6594-f6fc-409b-ab27-37dd2cacfe5f")
+		(property "Reference" "F29"
+			(at 233.68 368.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "O2 heater 10A"
+			(at 233.68 370.84 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FSAE PCBs:Little Fuse (01530008)"
+			(at 233.68 376.428 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 233.68 374.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 233.68 374.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d5e53d77-85ea-4227-925f-5c5697700ea5")
+		)
+		(pin "2"
+			(uuid "87bb1729-2305-456f-bca9-4737e04dc833")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "F29")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "F29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 154.94 318.77 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "be0253db-2478-4c15-830a-2464841d840b")
+		(property "Reference" "J21"
+			(at 154.94 312.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Intake_Air_Temp"
+			(at 146.304 319.786 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Molex-CLIK-Mate-P1.5mm:Molex_CLIK-Mate_502585-0270_1x02-1MP_P1.50mm_Horizontal"
+			(at 154.94 318.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 318.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 154.94 318.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7dfc839d-529c-4581-9e78-0c4d58590b4f")
+		)
+		(pin "1"
+			(uuid "3b53c140-3a29-4343-9213-1860d9ecb037")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "J21")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "J21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 160.02 304.8 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c2ba94c6-5182-449d-8439-a0d11e895daa")
+		(property "Reference" "#PWR078"
+			(at 166.37 304.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 159.766 302.768 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 304.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 304.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 160.02 304.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e82ba27e-d334-48f0-9514-b42453987582")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "#PWR078")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "#PWR078")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 147.32 361.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c43782ed-72ec-45f0-b475-424169b0f4e7")
+		(property "Reference" "#PWR062"
+			(at 147.32 367.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Chassis GND"
+			(at 154.178 362.458 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 363.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 363.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 147.32 361.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8c637bc0-f668-437f-9030-19bf9f00da48")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "#PWR062")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "#PWR062")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 160.02 330.2 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c6fd5074-7102-49ad-bf65-1e36dfcd1c04")
+		(property "Reference" "#PWR079"
+			(at 166.37 330.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 159.766 328.168 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 330.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 330.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 160.02 330.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cb1ae6c4-356d-474f-bbe2-eadbc60ca7e4")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "#PWR079")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "#PWR079")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 88.9 377.19 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c81eca2c-e31b-4a35-b614-78d83a1feb8d")
+		(property "Reference" "#PWR048"
+			(at 93.98 377.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Chassis GND"
+			(at 92.71 377.3169 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 90.17 377.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 377.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 88.9 377.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "726cb7be-9b87-4994-af4f-31f196ac32ec")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "#PWR048")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "#PWR048")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 142.24 375.92 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c90f1b8d-bb35-4657-9f34-8de1606c34d9")
+		(property "Reference" "J24"
+			(at 142.24 369.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fuel Pump"
+			(at 135.128 375.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "DF63M_2P_3_96DS_01_:CONN_DF63M-2P-3.96DS01_HIR"
+			(at 142.24 375.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 375.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 142.24 375.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d2f0a164-bbe0-4e31-82ae-9c7f7bcb07f4")
+		)
+		(pin "1"
+			(uuid "404cd451-9a9d-4e51-ac57-1f5244059dfd")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "J24")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "J24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 38.1 300.99 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d074097d-c2bd-4180-a9a9-96aa1b55229f")
+		(property "Reference" "J23"
+			(at 38.1 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Starter_Switch"
+			(at 29.21 301.498 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Molex-CLIK-Mate-P1.5mm:Molex_CLIK-Mate_502585-0270_1x02-1MP_P1.50mm_Horizontal"
+			(at 38.1 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 38.1 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "14922f33-775f-4b4e-a4f1-bc519f778b80")
+		)
+		(pin "1"
+			(uuid "da3efe07-380d-4444-9c37-ef7b2fdb9b2e")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "J23")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "J23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 92.71 396.24 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d46d5fdc-247c-4625-a0e0-d9fdf60b99be")
+		(property "Reference" "#PWR083"
+			(at 86.36 396.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 92.964 398.272 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 92.71 396.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 396.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 92.71 396.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "03d0ce7c-f3c0-44dd-88cf-ab090dfe4e03")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "#PWR083")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "#PWR083")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 154.94 327.66 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e045b409-3cd9-447d-8c3a-c943040825eb")
+		(property "Reference" "_10"
+			(at 157.226 288.798 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "O2_Sens"
+			(at 148.59 327.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FSAE PCBs:DF63M-3P"
+			(at 154.94 327.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 327.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 154.94 327.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8db6e7ab-01a2-4b56-b7f1-96a7a29afeed")
+		)
+		(pin "3"
+			(uuid "1786bb10-f34a-4af7-b7c5-3d7d65c833d6")
+		)
+		(pin "2"
+			(uuid "ad655e20-76cf-4593-bc31-ef5d7a4cbbc4")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "_10")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "_10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 129.54 323.85 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e1f3ecf9-5fcc-461a-a779-f738ce1be2d9")
+		(property "Reference" "D19"
+			(at 132.08 322.5799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 132.08 325.1199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 129.54 323.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 323.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 129.54 323.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 129.54 323.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 129.54 323.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e2205a05-735b-4c8f-bc75-4b6e3d957bd1")
+		)
+		(pin "2"
+			(uuid "f3535ef5-5bbf-4526-af68-4937944e04a7")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "D19")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "D19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 184.15 367.03 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f098ade0-5e5b-4aad-9bcb-00e6c9a27027")
+		(property "Reference" "F16"
+			(at 184.15 360.68 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fans 5A"
+			(at 184.15 363.22 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FSAE PCBs:Little Fuse (01530008)"
+			(at 184.15 368.808 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 367.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 184.15 367.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b0bc178b-2210-47f5-b586-017ef84d0af9")
+		)
+		(pin "1"
+			(uuid "75dbc215-c697-497f-8523-03e67ce9d848")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "F16")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "F16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FSAE Engine PCBs:PRY4-12V-900-1C-EF")
+		(at 49.53 393.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f2a3860b-264d-4ef5-94f0-a65c61e02a7f")
+		(property "Reference" "K10"
+			(at 50.8001 402.59 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Main Relay"
+			(at 48.2601 402.59 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "FSAE PCBs:Relay( PRY412V9001CEF)"
+			(at 49.53 393.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PRY4-12V-900-1C-EF_Same_Sky_-Formerly_CUI_Devices-.pdf"
+			(at 49.53 393.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "General Purpose Relay SPDT (1 Form C) 12VDC Coil Through Hole"
+			(at 49.53 393.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PRY4-12V-900-1C-EF_Same_Sky_-Formerly_CUI_Devices-.pdf"
+			(at 49.53 393.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky (Formerly CUI Devices)"
+			(at 49.53 393.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "19.8mm"
+			(at 49.53 393.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "PRY4-12V-900-1C-EF"
+			(at 49.53 393.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.0"
+			(at 49.53 393.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PRY4-12V-900-1C-EF/Same+Sky/view-part/"
+			(at 49.53 393.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 49.53 393.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "NC"
+			(uuid "5f29d403-40d0-40f1-ac95-e2fad3f47f6b")
+		)
+		(pin "NO"
+			(uuid "e6482857-aaf1-4f9e-b617-30a675ca2057")
+		)
+		(pin "C2"
+			(uuid "13c28a3e-8bae-4032-b1c7-aaa90b078efe")
+		)
+		(pin "COM"
+			(uuid "39e1678a-5b5c-478c-8a58-453e69c0f486")
+		)
+		(pin "C1"
+			(uuid "79b659f4-0538-4ca0-9ccc-cf3002201771")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "K10")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "K10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FSAE Engine PCBs:PRY4-12V-900-1C-EF")
+		(at 254 358.14 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f2c06ad8-3984-4be1-872f-05b889476f1d")
+		(property "Reference" "K11"
+			(at 254 345.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fuel Pump and Injectors"
+			(at 254 347.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FSAE PCBs:Relay( PRY412V9001CEF)"
+			(at 254 358.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PRY4-12V-900-1C-EF_Same_Sky_-Formerly_CUI_Devices-.pdf"
+			(at 254 358.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "General Purpose Relay SPDT (1 Form C) 12VDC Coil Through Hole"
+			(at 254 358.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PRY4-12V-900-1C-EF_Same_Sky_-Formerly_CUI_Devices-.pdf"
+			(at 254 358.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky (Formerly CUI Devices)"
+			(at 254 358.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "19.8mm"
+			(at 254 358.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "PRY4-12V-900-1C-EF"
+			(at 254 358.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.0"
+			(at 254 358.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PRY4-12V-900-1C-EF/Same+Sky/view-part/"
+			(at 254 358.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 254 358.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "NO"
+			(uuid "d419c926-4649-44ee-b2ba-ff85f3eda6a5")
+		)
+		(pin "COM"
+			(uuid "48e3d6c7-b1fd-4f60-ad4a-f85dc0349994")
+		)
+		(pin "C2"
+			(uuid "d725aeb7-47ea-4598-929f-e356cf4f2fb3")
+		)
+		(pin "NC"
+			(uuid "9df2a0b1-c368-4f35-ac7b-bc8705b5d349")
+		)
+		(pin "C1"
+			(uuid "e99ff35d-c099-4ce9-8b93-078da4a3ac94")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "K11")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "K11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FSAE Engine PCBs:PRY4-12V-900-1C-EF")
+		(at 115.57 322.58 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f494cd7f-fbff-4006-9da4-3f37abd36d44")
+		(property "Reference" "K8"
+			(at 115.57 309.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "starter control relay"
+			(at 116.84 331.724 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FSAE PCBs:Relay( PRY412V9001CEF)"
+			(at 115.57 322.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PRY4-12V-900-1C-EF_Same_Sky_-Formerly_CUI_Devices-.pdf"
+			(at 115.57 322.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "General Purpose Relay SPDT (1 Form C) 12VDC Coil Through Hole"
+			(at 115.57 322.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PRY4-12V-900-1C-EF_Same_Sky_-Formerly_CUI_Devices-.pdf"
+			(at 115.57 322.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky (Formerly CUI Devices)"
+			(at 115.57 322.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "19.8mm"
+			(at 115.57 322.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "PRY4-12V-900-1C-EF"
+			(at 115.57 322.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.0"
+			(at 115.57 322.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PRY4-12V-900-1C-EF/Same+Sky/view-part/"
+			(at 115.57 322.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 115.57 322.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "C2"
+			(uuid "e5066888-147d-4704-a933-bfebd80da065")
+		)
+		(pin "C1"
+			(uuid "c0392aa2-4b55-4d19-97ea-c303382292e7")
+		)
+		(pin "NC"
+			(uuid "8c7445bf-2ba8-4819-80b2-a642901b41cf")
+		)
+		(pin "NO"
+			(uuid "dd4faaa1-ba76-4f91-babc-1890867a9ac6")
+		)
+		(pin "COM"
+			(uuid "269cfd20-e3d8-4edb-8af2-6b2d6e60db1d")
+		)
+		(instances
+			(project "FSAE Engine PCB New Relays"
+				(path "/a01edd1b-1d6b-4c4d-8d83-1474a631e652"
+					(reference "K8")
+					(unit 1)
+				)
+			)
+			(project "FSAEClubCar"
+				(path "/f4a3be7d-51ca-4426-b777-6c682d495711"
+					(reference "K8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
